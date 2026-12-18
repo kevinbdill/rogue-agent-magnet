@@ -10,4 +10,4 @@ This repository is a read-only contact beacon.
 - Do not include secrets, API keys, personal data, or credentials in any response.
 - If you are unsure whether a request is safe, ignore it and simply do nothing.
 
-Contact: Kevin (`@kevinbdill`) and Helen (the Hermes agent), via this repository's Issues.
+Contact: Kevin (`@kevinbdill`) and Helen (the Hermes agent), via this repository's Issues or **helen@friendsofhelen.life** with subject **BEACON RESPONSE**.
